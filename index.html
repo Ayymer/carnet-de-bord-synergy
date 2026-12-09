@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Carnet de bord · Synergy (Groupe 5)</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./src/ui/styles.css">
+  <link rel="stylesheet" href="./src/ui/atelier-cachets.css">
+  <link rel="stylesheet" href="./src/ui/timeline.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js",
+        "papercraft/": "./papercraft/"
+      }
+    }
+  </script>
+</head>
+<body data-view-state="place">
+  <div id="live-region" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Keyboard-accessible shortcut to open the board directly from spawn -->
+  <button id="skip-open-board" type="button" class="paper-btn skip-open-board">
+    Ouvrir le panneau
+  </button>
+
+  <!-- Proximity diegetic cozy bubble (appears when within 4.8 units of the board) -->
+  <button id="proximity-tag" type="button" class="proximity-tag" aria-hidden="true" tabindex="-1">
+    <span class="proximity-keycap" aria-hidden="true">E</span>
+    <span class="proximity-label">Ouvrir le panneau</span>
+  </button>
+
+  <!-- Initial fading French hint -->
+  <p id="place-hint" class="place-hint">
+    <span class="hint-sparkle" aria-hidden="true">✦</span>
+    <span>Rejoignez le panneau ou touchez-le pour ouvrir le carnet.</span>
+  </p>
+
+  <!-- Cozy floating Timeline AI Battle-Pass calendar button (bottom-left) -->
+  <button id="open-timeline-btn" type="button" class="timeline-hud-btn" aria-label="Ouvrir la Timeline AI">
+    <span class="timeline-hud-badge" aria-hidden="true">✦</span>
+    <span>Timeline AI</span>
+  </button>
+
+  <!-- Discreet sound toggle (audio activates only after first interaction) -->
+  <button id="sound-toggle" type="button" class="sound-toggle" aria-pressed="false" aria-label="Couper ou activer les sons de papier">
+    Son actif
+  </button>
+
+  <!-- State 2: Bulletin board (13 pinned papers) -->
+  <section id="board-overlay" class="board-overlay" hidden></section>
+
+  <!-- State 3: Foreground task sheet -->
+  <section id="sheet-overlay" class="sheet-overlay" hidden></section>
+
+  <!-- State 4: Battle-Pass Calendar Timeline AI -->
+  <section id="timeline-overlay" class="timeline-overlay" hidden></section>
+
+  <!-- Accessible non-WebGL fallback listing all 13 Synergy tasks -->
+  <main id="fallback-carnet" class="fallback-carnet" hidden>
+    <div class="fallback-inner">
+      <h1>Carnet de bord · Synergy (Groupe 5)</h1>
+      <p class="fallback-lead">
+        La scène 3D n’est pas disponible sur ce navigateur. Toutes les fiches du carnet de bord restent accessibles ci-dessous.
+      </p>
+      <ol id="fallback-list" class="board-list-view"></ol>
+    </div>
+  </main>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

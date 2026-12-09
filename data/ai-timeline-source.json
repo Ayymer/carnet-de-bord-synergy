@@ -1,0 +1,115 @@
+{
+  "documentId": "01a25b7e-72dd-7438-a01c-a43084548c27",
+  "title": "Timeline AI — Projet Marketing (Synergy)",
+  "subtitle": "Synthèse chronologique de l'assistance IA mobilisée par le Groupe 5 (Aymeric, Rayane & Raphaël)",
+  "intro": "Synthèse chronologique de la collaboration humain–IA au fil du projet : demande, livrable produit, apport concret de l'IA et reprise critique humaine, sans reproduction mot pour mot des prompts.",
+  "milestones": [
+    {
+      "tier": 1,
+      "dateLabel": "3 déc. 2026",
+      "dateIso": "2026-12-03",
+      "title": "Récupération du contexte produit",
+      "tasks": [
+        "01",
+        "05"
+      ],
+      "tool": "Claude (Figma & Notion)",
+      "requestAndDeliverable": "Retrouver les archives du précédent PFE (Project MADE / Synergy) : concept, notes, premiers entretiens et prototype Figma.",
+      "aiContributionAndHumanReview": "L'IA a accéléré la collecte d'éléments dispersés ; un échange humain direct a ensuite été indispensable pour réexpliquer la vision et aligner le périmètre du groupe."
+    },
+    {
+      "tier": 2,
+      "dateLabel": "3 déc. 2026",
+      "dateIso": "2026-12-03",
+      "title": "Structuration des notes et du workspace",
+      "tasks": [
+        "02",
+        "03",
+        "04"
+      ],
+      "tool": "Macro IA & OpenBot",
+      "requestAndDeliverable": "Reformuler les notes initiales en paragraphes fluides, ouvrir un Wiki de cadrage et structurer le suivi des tâches selon le brief officiel de Pauline Merlet (4 jalons, échéance du 18 déc., triade Objectifs / Moyens / Résultats).",
+      "aiContributionAndHumanReview": "L'équipe a fixé les règles éditoriales (refus du style liste, source unique sans double saisie) et recalé le plan initial dès réception du brief écrit et intégration de Raphaël."
+    },
+    {
+      "tier": 3,
+      "dateLabel": "3 → 9 déc. 2026",
+      "dateIso": "2026-12-05",
+      "title": "Problématique, offre, plateforme de marque & refonte Figma",
+      "tasks": [
+        "06"
+      ],
+      "tool": "Claude",
+      "requestAndDeliverable": "Structurer la grille Séance 1 (Problématique, Offre, Plateforme de marque) et décliner le deck Figma « marketing · séance 2 » dans la direction artistique finale Synergy.",
+      "aiContributionAndHumanReview": "L'IA a accéléré la mise en forme et les premières formulations ; le recentrage stratégique (Service Swap gratuit, périmètre France entière, partenaires généraux, charte visuelle) relève de l'arbitrage collectif du trio."
+    },
+    {
+      "tier": 4,
+      "dateLabel": "3 → 9 déc. 2026",
+      "dateIso": "2026-12-07",
+      "title": "Étude de marché secondaire & anonymisation du terrain",
+      "tasks": [
+        "07"
+      ],
+      "tool": "Claude & OpenBot",
+      "requestAndDeliverable": "Rassembler et vérifier des données sectorielles officielles (SNEP 2025, Luminate 2025, CNM, MIDiA 2024, DGCA/SMAC), puis intégrer et anonymiser le terrain primaire du précédent PFE de Rayane (entretiens artistes, entretien structure Trempo du 11 déc. 2025, questionnaire n = 33).",
+      "aiContributionAndHumanReview": "L'IA a facilité le croisement documentaire et l'anonymisation ; l'équipe a vérifié les chiffres clés, retiré l'hypothèse payante à 4,99 €/mois et distingué les acquis côté offre du complément terrain marché restant à mener."
+    },
+    {
+      "tier": 5,
+      "dateLabel": "7 → 9 déc. 2026",
+      "dateIso": "2026-12-08",
+      "title": "Audit croisé, fact-checking & cadrage des livrables",
+      "tasks": [
+        "06",
+        "07",
+        "08",
+        "09"
+      ],
+      "tool": "OpenBot",
+      "requestAndDeliverable": "Contrôler la cohérence entre le brief, les livrables et les fiches tâches ; vérifier les tarifs publics (Groover, SoundCloud, Bandcamp), expliciter la raison d'être (loi PACTE, 2019), harmoniser le suivi en 13 étapes et confirmer l'architecture en 2 livrables.",
+      "aiContributionAndHumanReview": "L'audit assisté a permis de corriger en amont les écarts de cohérence (typographie, périmètre géographique, doublons) ; la répartition des rôles en trio et le choix des traces retenues sont des décisions humaines."
+    },
+    {
+      "tier": 6,
+      "dateLabel": "9 déc. 2026",
+      "dateIso": "2026-12-09",
+      "title": "Benchmark des solutions indirectes & substituts",
+      "tasks": [
+        "10"
+      ],
+      "tool": "OpenBot",
+      "requestAndDeliverable": "Réévaluer la pertinence de clôturer la Tâche 10 sans comparatif, puis construire un benchmark sourcé de 8 acteurs en 6 familles (Vampr, SoundBetter, Fiverr/Malt, Groover/SoundCloud/Bandcamp, réseaux/forums informels, Simbi/SEL) avec matrice et carte de positionnement.",
+      "aiContributionAndHumanReview": "Le recadrage critique a évité le piège du « zéro concurrent » en soutenance et transformé l'absence de clone direct en preuve stratégique chiffrée."
+    },
+    {
+      "tier": 7,
+      "dateLabel": "9 déc. 2026",
+      "dateIso": "2026-12-09",
+      "title": "Synthèse de la stratégie marketing",
+      "tasks": [
+        "11"
+      ],
+      "tool": "OpenBot",
+      "requestAndDeliverable": "Formaliser une stratégie marketing synthétique et défendable (segments prioritaires, modèle économique compatible avec la gratuité du swap, canaux d'acquisition, déploiement en 3 phases et 4 KPI).",
+      "aiContributionAndHumanReview": "Format volontairement sobre et prêt à être repris dans le support de présentation, en maintenant la cohérence avec le pivot gratuit et en réservant la validation des sponsors à l'enquête terrain."
+    },
+    {
+      "tier": 8,
+      "dateLabel": "9 déc. 2026",
+      "dateIso": "2026-12-09",
+      "title": "Carnet de bord interactif 3D & menu Timeline AI",
+      "tasks": [
+        "08",
+        "13"
+      ],
+      "tool": "OpenBot",
+      "requestAndDeliverable": "Concevoir la direction visuelle et développer le carnet de bord interactif 3D papercraft (place de village inspirée d'Animal Crossing et de Petit Planet, palette Synergy sans images IA) : panneau d'affichage des 13 tâches avec cachets dédiés, lecture au premier plan et menu chronologique interactif Timeline AI (vue calendrier de type battle pass détaillant chaque jalon au clic).",
+      "aiContributionAndHumanReview": "L'IA a accéléré le développement 3D, l'habillage d'interface et la structuration des données ; Aymeric a piloté le concept, les références visuelles, la séparation entre récit des tâches et synthèse IA, ainsi que la validation finale de l'expérience."
+    }
+  ],
+  "reflection": {
+    "aiAddedValue": "Gain de temps sur la récupération d'archives, la structuration documentaire, la vérification croisée de sources publiques, l'anonymisation de données qualitatives et le prototypage technique du carnet interactif.",
+    "humanOwnership": "La vision produit Synergy, les arbitrages de périmètre (gratuité du cœur d'usage, échelle nationale), la répartition des rôles en trio, la conduite des entretiens et questionnaires terrain, la direction artistique sur Figma et la validation critique de chaque livrable."
+  }
+}
